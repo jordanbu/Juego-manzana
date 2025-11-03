@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salvando Frutas - Juego de Procesos Redox</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <div class="game-container">
+        <div class="header">
+            <h1>🍎 Salvando Frutas de la Oxidación</h1>
+            <p>¡Usa antioxidantes para evitar el pardeamiento enzimático!</p>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-value" id="score">0</div>
+                <div class="stat-label">Frutas Salvadas</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="lost">0</div>
+                <div class="stat-label">Frutas Oxidadas</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="level">1</div>
+                <div class="stat-label">Nivel</div>
+            </div>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <div class="instruction">
+                💡 <strong>Instrucciones:</strong> Las frutas cortadas se oxidan rápidamente. Selecciona un antioxidante y haz clic en las frutas para salvarlas antes de que se pongan marrones.
+            </div>
+
+            <div class="antioxidants">
+                <button class="antioxidant" data-antioxidant="vitamina-c">
+                    🍋 Vitamina C
+                </button>
+                <button class="antioxidant" data-antioxidant="te-verde">
+                    🍵 Té Verde
+                </button>
+                <button class="antioxidant" data-antioxidant="frio">
+                    ❄️ Refrigeración
+                </button>
+            </div>
+
+            <div class="fruits-container" id="fruitsContainer"></div>
+
+            <div class="educational-info">
+                <h3>🔬 ¿Sabías que...?</h3>
+                <p id="educationalText">
+                    La oxidación de frutas ocurre cuando la enzima polifenol oxidasa (PPO) reacciona con compuestos fenólicos en presencia de oxígeno, formando quinonas que se polimerizan en melaninas (pigmentos marrones).
+                </p>
+            </div>
+        </div>
+    </div>
+
+        <script defer src="juego.js"></script>
+</body>
+</html>
